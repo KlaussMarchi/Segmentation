@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+segmentation-models-pytorch
+monai
+opencv-python
+matplotlib
+tqdm
+jupyter
+pandas
+numpy
