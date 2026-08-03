@@ -1,5 +1,11 @@
 *.png
 *.jpg
 *.jpeg
+*.pt
 __pycache__/
 .ipynb_checkpoints/
+Models/
+Dataset/Dataset_BUSI_with_GT/
+Dataset/images/
+Dataset/masks/
+*.nbconvert.ipynb
